@@ -14,6 +14,7 @@ https://drisc.io/hallway/twtxt.txt: Error: Request failed with status code 404
 http://memoriata.com: Error: getaddrinfo EAI_AGAIN memoriata.com
 https://iko.soy: Error: socket hang up
 https://phse.net/twtxt/merv.txt: Error: Request failed with status code 404
+https://rosano.ca: Error: read ECONNRESET
 https://rosano.ca/feed: took longer then 30 sec to respond
 https://gndclouds.cc: Error: getaddrinfo ENOTFOUND gndclouds.cc
 https://t.seed.hex22.org/twtxt.txt: Error: Client network socket disconnected before secure TLS connection was established
@@ -63,12 +64,9 @@ https://0l.wtf: Error: getaddrinfo ENOTFOUND 0l.wtf
 https://0l.wtf/rss.xml: Error: getaddrinfo ENOTFOUND 0l.wtf
 https://0l.wtf/twtxt.txt: Error: getaddrinfo ENOTFOUND 0l.wtf
 https://hugo.soucy.cc/index.xml: Error: Request failed with status code 404
-https://darch.dk: Error: Request failed with status code 403
-https://darch.dk/twtxt.txt: Error: Request failed with status code 403
-https://darch.dk/feed/page:feed.xml: Error: Request failed with status code 403
-https://natehn.com: Error: write EPROTO 128095821556672:error:14094458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1563:SSL alert number 112
+https://natehn.com: Error: write EPROTO 130652679384000:error:14094458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1563:SSL alert number 112
 
-https://natehn.com/index.xml: Error: write EPROTO 128095821556672:error:14094458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1563:SSL alert number 112
+https://natehn.com/index.xml: Error: write EPROTO 130652679384000:error:14094458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1563:SSL alert number 112
 
 https://dom.ink/tw.txt: Error: Request failed with status code 404
 https://eric.jetzt: Error: getaddrinfo ENOTFOUND eric.jetzt
@@ -77,7 +75,7 @@ https://itwont.work/atom.xml: Error: Request failed with status code 404
 https://wilde-at-heart.garden/txtwt.txt: Error: Request failed with status code 404
 https://wilde-at-heart.garden/notes/feed.xml: Error: Request failed with status code 404
 https://voidjumper.glass: took longer then 30 sec to respond
-https://dyslexic.ink: took longer then 30 sec to respond
+https://dyslexic.ink: Error: Request failed with status code 503
 https://astrid.tech/tw.txt: Error: Request failed with status code 404
 https://astrid.tech/atom.xml: Error: Request failed with status code 404
 https://ryutaroikeda.ovh: Error: getaddrinfo ENOTFOUND ryutaroikeda.ovh
